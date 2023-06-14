@@ -1,0 +1,1 @@
+This repo was created to upload my first simple beginner projects. Ofcourse they are not perfect and bug-proof. Maybe I will upload more simple codes to this repo in future, and maybe not. But I'm active in other repos :)
